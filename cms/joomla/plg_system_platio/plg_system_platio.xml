@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>plg_system_platio</name>
+    <version>1.0.0</version>
+    <creationDate>2025-01-01</creationDate>
+    <author>Platio</author>
+    <authorEmail>support@platio.by</authorEmail>
+    <authorUrl>https://platio.by</authorUrl>
+    <copyright>(C) Platio. All rights reserved.</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <description>PLG_SYSTEM_PLATIO_DESCRIPTION</description>
+    <namespace path="src">Platio\Plugin\System\Platio</namespace>
+
+    <files>
+        <folder plugin="plg_system_platio">services</folder>
+        <folder>src</folder>
+        <folder>helpers</folder>
+    </files>
+
+    <languages>
+        <language tag="en-GB">language/en-GB/plg_system_platio.ini</language>
+        <language tag="ru-RU">language/ru-RU/plg_system_platio.ini</language>
+    </languages>
+
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="api_token"
+                    type="text"
+                    label="PLG_SYSTEM_PLATIO_API_TOKEN"
+                    description="PLG_SYSTEM_PLATIO_API_TOKEN_DESC"
+                    required="true"
+                />
+                <field
+                    name="shop_id"
+                    type="text"
+                    label="PLG_SYSTEM_PLATIO_SHOP_ID"
+                    description="PLG_SYSTEM_PLATIO_SHOP_ID_DESC"
+                    required="true"
+                />
+                <field
+                    name="api_url"
+                    type="text"
+                    label="PLG_SYSTEM_PLATIO_API_URL"
+                    description="PLG_SYSTEM_PLATIO_API_URL_DESC"
+                    default="https://platio.by/api/v3"
+                />
+                <field
+                    name="language"
+                    type="list"
+                    label="PLG_SYSTEM_PLATIO_LANGUAGE"
+                    description="PLG_SYSTEM_PLATIO_LANGUAGE_DESC"
+                    default="ru"
+                >
+                    <option value="ru">Русский</option>
+                    <option value="en">English</option>
+                </field>
+                <field
+                    name="callback_secret"
+                    type="text"
+                    label="PLG_SYSTEM_PLATIO_CALLBACK_SECRET"
+                    description="PLG_SYSTEM_PLATIO_CALLBACK_SECRET_DESC"
+                />
+                <field
+                    name="debug"
+                    type="radio"
+                    label="PLG_SYSTEM_PLATIO_DEBUG"
+                    default="0"
+                >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+            </fieldset>
+        </fields>
+    </config>
+</extension>

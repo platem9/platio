@@ -1,0 +1,5 @@
+plans/
+openapi-v3.yaml
+node_modules
+.venv
+python/.pytest_cache

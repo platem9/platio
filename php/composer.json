@@ -1,0 +1,31 @@
+{
+    "name": "platio/sdk",
+    "description": "PHP SDK for Platio API v3",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Platio Team",
+            "email": "support@platio.by"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Platio\\Sdk\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Platio\\Sdk\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
